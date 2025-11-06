@@ -63,7 +63,7 @@ export NWNX_RUBY_SKIP=y
 export NWNX_SPELLCHECKER_SKIP=y
 export NWNX_TRACKING_SKIP=y
 
-LD_PRELOAD=~/unified/Binaries/NWNX_Core.so \
+LD_PRELOAD="$NWNX_CORE_LOAD_PATH"/NWNX_Core.so \
  ./nwserver-linux \
   -module "$MODNAME" \
   -maxclients 32 \
